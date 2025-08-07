@@ -14,6 +14,10 @@ connectDB();
 
 // middleware
 const app = express();
+const allowedOrigins = [
+  "http://localhost:5173",
+  "https://loan-manager-payment-reminders.netlify.app/",
+];
 app.use(
   cors({
     origin: allowedOrigins,
