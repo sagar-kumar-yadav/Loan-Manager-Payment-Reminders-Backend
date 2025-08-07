@@ -14,10 +14,11 @@ connectDB();
 
 // middleware
 const app = express();
-app.use(cors({
-  origin: 'https://loan-manager-payment-reminders-backend-1.onrender.com', // Your Vite dev URL
-  credentials: true
-}));
+app.use(
+  cors({
+    origin: allowedOrigins,
+  })
+);
 app.use(express.json());
 app.use(morgan("dev"));
 
